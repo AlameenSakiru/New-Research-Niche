@@ -45,7 +45,7 @@ In YouTube Studio, open **Settings**:
 - **Channel, Basic info:** choose the country you really live in, and paste these keywords
 
 ```
-united mistakes, us states, 50 states, us states cartoon, us states animation, states as characters, geography cartoon, map cartoon, american states, texas, rhode island, funny animation
+united mistakes, us states, 50 states, us states animation, us states cartoon, us states be like, us states memes, us states stereotypes, us states trivia, if states were people, states vs each other, every state, american states, cartoon states, us geography, funny geography, geography facts, map animation, texas, rhode island, washington dc
 ```
 
 - **Channel, Advanced settings, Audience:** choose **"No, set this channel as not made for kids."** This is right because we write for teens and adults. If we ever make a video for children, that one must be marked as made for kids.
