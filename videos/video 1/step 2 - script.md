@@ -1,20 +1,37 @@
-# Video 1, step 2: the script
+# Video 1: the full script
 
-**Title:** They Picked a Traffic Cone Over Rhode Island... Then the LAVA Came
+**Title:** The Smallest State Lost to a TRAFFIC CONE... Then LAVA Came 🌋
 
-**The story in one line:** the states pick a traffic cone instead of Rhode Island, and then only Rhode Island can save them.
+**In one line:** 49 states vote for a traffic cone over Rhode Island, and then only Rhode Island can save them.
+
+## The cast and how they sound
+
+| Character | Voice |
+|---|---|
+| **D.C.**, the host | A tired sports teacher. Flat, slow, never surprised |
+| **Rhode Island**, the hero | Small, soft and hopeful |
+| **Texas** | Deep, loud and proud |
+| **California** | Relaxed and cool, even next to lava |
+| **Alaska** | Very deep, but gentle |
+| **Florida** | Wild and far too excited |
+| **Massachusetts** | Fast and loud |
+| **Pennsylvania** | Clever, and he knows it |
+| **New York** | Impatient |
+| **Wyoming** | Quiet and polite |
+| **Everyone else** | One short, silly voice each |
+| **The cone** | Silent. Always |
 
 ---
 
-## 1. The picking (about 0:00)
+## 1. The picking
 
 *Close on Rhode Island. Eyes shut. Fingers crossed.*
 
-**RHODE ISLAND:** Please pick me. Please pick me. Please pick me.
+**RHODE ISLAND:** *(whispering)* Please pick me. Please pick me. Please pick me.
 
 *Wide shot: fifty states lined up on a sports field. Texas and California stand in front as captains. D.C. sits on a tall chair with a whistle.*
 
-**D.C.:** Captains. Pick your teams.
+**D.C.:** *(bored)* Captains. Pick your teams.
 
 **TEXAS:** Alaska.
 
@@ -30,7 +47,7 @@
 
 **TEXAS:** Wyoming.
 
-**WYOMING:** You can SEE me?!
+**WYOMING:** *(shocked)* You can SEE me?!
 
 *On screen: "TRUE. Wyoming has the fewest people of any state."*
 
@@ -58,11 +75,21 @@
 
 *It is.*
 
+**D.C.:** You can't just pick a cone. We have to vote. Hands up for the cone.
+
+*Forty-nine hands go up.*
+
+**D.C.:** Hands up for Rhode Island.
+
+*One tiny hand. It's Rhode Island's.*
+
+**D.C.:** Forty-nine to one. The cone's in.
+
 **EVERYONE:** CONE! CONE! CONE!
 
 **RHODE ISLAND:** That's okay. I'll... keep score.
 
-## 2. The bench (about 1:00)
+## 2. The bench
 
 *Rhode Island alone on a long, empty bench. His name is on his shirt. It's so long that it wraps around him and trails along the ground.*
 
@@ -78,13 +105,17 @@
 
 *On screen: "TRUE. He said no eleven times."*
 
+**RHODE ISLAND:** *(giggling)* Ha. Page twelve.
+
+**D.C.:** ...Please stop.
+
 *Behind them, the ball bounces off the cone and into the goal.*
 
 **EVERYONE:** CONE! CONE! CONE!
 
 **RHODE ISLAND:** ...He IS really good.
 
-## 3. The lava (about 1:30)
+## 3. The lava
 
 *The ground rumbles. Everybody freezes, except California, who keeps sipping his coffee.*
 
@@ -112,11 +143,15 @@
 
 **D.C.:** I just laminate them.
 
+**RHODE ISLAND:** *(hand up)* Um, I think I can-
+
+**TEXAS:** Not now, little buddy.
+
 *A piece of the rock breaks off and sinks.*
 
 **D.C.:** Oh. And the rock is melting.
 
-## 4. Texas and California (about 2:10)
+## 4. Texas and California
 
 **TEXAS:** Stand back. Everything's bigger in Texas.
 
@@ -128,7 +163,9 @@
 
 **TEXAS:** ...Ow.
 
-**CALIFORNIA:** Amateur.
+**RHODE ISLAND:** Excuse me, my name is-
+
+**CALIFORNIA:** Step aside, tiny. Watch a star.
 
 *C-A-L-I-F-O-R-N-I-A. Sunglasses on. He walks it like a red carpet. Two steps short.*
 
@@ -146,11 +183,11 @@
 
 *Splash.*
 
-## 5. The bad ideas (about 2:50)
+## 5. The bad ideas
 
 *The rock is shrinking. The states start to panic.*
 
-**FLORIDA:** I'll ride a gator across.
+**FLORIDA:** I'll ride a gator across!
 
 *A gator looks at the lava. It looks at Florida. It walks away.*
 
@@ -182,9 +219,11 @@
 
 *On screen: "TRUE. The Big Island is made of five of them."*
 
-## 6. The long names (about 3:35)
+## 6. The long names
 
-*Everybody turns around. They need a LONG name.*
+*Everybody turns around. They need a LONG name. Behind Alaska, a tiny hand is waving. Nobody can see it.*
+
+**RHODE ISLAND:** Hello? Hello!
 
 **MASSACHUSETTS:** Thirteen letters. Wicked easy.
 
@@ -226,7 +265,7 @@
 
 *Splash.*
 
-## 7. Out of names (about 4:35)
+## 7. Out of names
 
 *The rock is tiny now. All fifty states are piled up in one big heap. Alaska is sitting on Delaware.*
 
@@ -252,7 +291,7 @@
 
 **RHODE ISLAND:** My NAME isn't.
 
-## 8. The bridge (about 5:05)
+## 8. The bridge
 
 *R. H. O. D. E. Each letter lands on a higher note. The states start counting out loud.*
 
@@ -288,7 +327,7 @@
 
 *The cone drops into the space. Click. A perfect fit.*
 
-## 9. The crossing (about 5:55)
+## 9. The crossing
 
 *All the states run across the name of the one they didn't pick.*
 
@@ -320,11 +359,21 @@
 
 **RHODE ISLAND:** I'm picking you.
 
-*Every state grabs on behind him and pulls. They all tumble onto the grass. Safe.*
+*Every state grabs on behind him and pulls. They all tumble onto the grass. Safe. Behind them the bridge sinks, with the cone still in it.*
 
-## 10. The new captain (about 6:35)
+**CALIFORNIA:** NOOOOO!
 
-**D.C.:** New game. New captain.
+*Silence. Then the cone shoots out of the lava, smoking, spins in the air, and lands upright next to Rhode Island.*
+
+**EVERYONE:** CONE! CONE! CONE!
+
+## 10. The new captain
+
+**D.C.:** New game. New captain. Hands up for Rhode Island.
+
+*Forty-nine hands go up. The cone falls over.*
+
+**D.C.:** I'll count that as a yes.
 
 *He puts the captain's hat on Rhode Island. It covers his whole face.*
 
@@ -332,7 +381,7 @@
 
 *Rhode Island walks down the line and stops in front of Texas. Texas has his eyes shut and his fingers crossed, just like the first shot.*
 
-**TEXAS:** Please pick me. Please pick me. Please pick me.
+**TEXAS:** *(whispering)* Please pick me. Please pick me. Please pick me.
 
 **RHODE ISLAND:** I pick...
 
@@ -344,12 +393,13 @@
 
 **TEXAS:** ...No, that's fair.
 
-*CONE! CONE! CONE! End card: "How long is YOUR state's name? Could it save everyone?"*
+*End card: "How long is YOUR state's name? Could it save everyone?"*
 
 ---
 
-## Checked before writing
+## Checked
 
+- **The title is true.** Rhode Island really loses the vote to the cone, 49 to 1.
 - **The bridge maths is real.** The gap is 12 steps. Only Massachusetts and Pennsylvania reach it with one word. Rhode Island is 11 letters plus the space, so with the cone it fits exactly.
 - **The teams add up.** 48 states to pick, 47 get picked. Texas ends with 24 players, and California with 23 and a cone.
 
