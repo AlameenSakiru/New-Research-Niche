@@ -2,6 +2,8 @@
 
 22 December 2026
 
+> Title changed later the same day to **They Picked a Traffic Cone Over Rhode Island... Then the LAVA Came**. YouTube's rules name "emotionally manipulative formulas" that copy existing formats, and "Nobody picked..." is a formula many channels now use.
+
 ## The idea
 
 **Nobody Picked the Smallest State... Then the LAVA Came**

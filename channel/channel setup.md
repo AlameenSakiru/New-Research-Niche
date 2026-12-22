@@ -29,7 +29,7 @@ In YouTube Studio (studio.youtube.com), open **Customization**, then **Profile**
 
 United Mistakes is a cartoon where the 50 US states walk, talk and get into terrible trouble. Can Texas cross a lake of lava on a five-letter name? Why did everyone pick a traffic cone over Rhode Island? Can anybody see Wyoming?
 
-The situations are silly. The facts are real.
+Original characters. Original stories. The situations are silly, but the facts are real.
 
 Your host is Washington, D.C., who is not a state and is completely fine about it. (He is not fine about it.)
 

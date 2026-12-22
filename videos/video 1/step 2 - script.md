@@ -1,6 +1,6 @@
 # Video 1, step 2: the script
 
-**Title:** Nobody Picked the Smallest State... Then the LAVA Came
+**Title:** They Picked a Traffic Cone Over Rhode Island... Then the LAVA Came
 
 **The story in one line:** the states pick a traffic cone instead of Rhode Island, and then only Rhode Island can save them.
 
@@ -32,11 +32,15 @@
 
 **WYOMING:** You can SEE me?!
 
+*On screen: "TRUE. Wyoming has the fewest people of any state."*
+
 **CALIFORNIA:** Delaware.
 
 **DELAWARE:** First!
 
 **D.C.:** You're forty-sixth.
+
+*On screen: "TRUE. Delaware was the first state to say yes to the Constitution."*
 
 *Texas takes Vermont. One state is left. Rhode Island takes a deep breath and steps forward.*
 
@@ -85,6 +89,8 @@
 *The ground rumbles. Everybody freezes, except California, who keeps sipping his coffee.*
 
 **CALIFORNIA:** Relax. That's just a Tuesday.
+
+*On screen: "TRUE. Southern California has about 10,000 earthquakes a year. Most are too small to feel."*
 
 *The field cracks. Lava rises on every side. The field is now a rock in the middle of a lava lake.*
 
@@ -160,6 +166,8 @@
 
 **NEBRASKA:** I have waited my whole life for this.
 
+*On screen: "TRUE. Iowa grows more corn than any other state."*
+
 *They tip a mountain of corn into the lava. Silence. Pop. Pop. POP. A giant wave of popcorn buries everybody.*
 
 **D.C.:** *(chewing)* That did not help.
@@ -171,6 +179,8 @@
 **D.C.:** Why are you so calm?
 
 **HAWAII:** I live on a volcano.
+
+*On screen: "TRUE. The Big Island is made of five of them."*
 
 ## 6. The long names (about 3:35)
 
@@ -234,6 +244,8 @@
 
 **TEXAS:** Little buddy, it takes a hundred and seventy of you to make one of me.
 
+*On screen: "TRUE. He checked."*
+
 **RHODE ISLAND:** I know I'm small.
 
 *He looks at the lava.*
@@ -290,6 +302,10 @@
 
 **RHODE ISLAND:** I've... got you... big guy.
 
+*On screen: "TRUE. Alaska is more than twice the size of Texas."*
+
+**TEXAS:** *(reading it)* HEY!
+
 *One state is left on the rock: Texas.*
 
 **TEXAS:** Captains go last.
@@ -336,5 +352,15 @@
 
 - **The bridge maths is real.** The gap is 12 steps. Only Massachusetts and Pennsylvania reach it with one word. Rhode Island is 11 letters plus the space, so with the cone it fits exactly.
 - **The teams add up.** 48 states to pick, 47 get picked. Texas ends with 24 players, and California with 23 and a cone.
-- **Rhode Island signed last.** The National Archives says it turned down the Constitution 11 times and ratified on 29 May 1790, the last state to do so.
-- **170 Rhode Islands make one Texas.** 268,596 square miles divided by 1,545 is about 174.
+
+| Fact on screen | Checked with |
+|---|---|
+| Rhode Island said no 11 times and signed last, on 29 May 1790 | National Archives |
+| Delaware was the first to ratify, on 7 December 1787 | Delaware Public Archives |
+| Wyoming has the fewest people | Census Bureau figures |
+| Southern California: about 10,000 earthquakes a year, most not felt | US Geological Survey figure |
+| Iowa grows the most corn | USDA 2025 crop summary |
+| Hawaii's Big Island is made of five volcanoes | US Geological Survey |
+| Pennsylvania, Kentucky, Massachusetts and Virginia call themselves commonwealths | Their official names |
+| 174 Rhode Islands fit in one Texas (268,596 and 1,545 square miles) | Census Bureau figures |
+| Alaska is about 2.5 times the size of Texas | Census Bureau figures |
