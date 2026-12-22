@@ -1,0 +1,5 @@
+cache/
+voice/*
+pictures/*
+!voice/.gitkeep
+!pictures/.gitkeep
