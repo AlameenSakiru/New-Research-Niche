@@ -34,6 +34,8 @@
 
 **People want an honest version and mostly can't find one.** Search YouTube for what the Sumerian tablets say and you get rows of near-identical videos titled "AI Just Translated Ancient Sumerian Texts And Reveals Terrifying Knowledge". Meanwhile the most repeated complaint I found from history viewers is that informative videos have been flooded by AI. One wrote this month: "I listen to a lot of space and history at night, and its just flooded with AI slop now." ([ResetEra](https://www.resetera.com/threads/ai-slop-is-rewriting-video-game-history.1715915/))
 
+**They're typing it into the search box.** YouTube's own suggestions include "the book of enoch plain english", "book of enoch simplified", "epic of gilgamesh full story" and nine variations on books being removed from the Bible. People are even searching for "deep dive history the book of giants". Suggestions show that people ask, though not how many.
+
 **Surprise beats summary.** Deep Past's hits correct something people half-believe: "The 'Handbag of the Gods' Was Never a Bag", "The Anunnaki Were Never Aliens". Channels that simply retold lesser-known myths did badly: [The Myth Path](https://www.youtube.com/@TheMythPath07) has 267,000 views and 257 subscribers, and [Ancestral Tale](https://www.youtube.com/@AncestralTale-d7o) has 323 subscribers from 78 videos. So famous books get the "whole story" title, and lesser-known ones lead with the strangest true thing inside.
 
 **The clickbait version is burning out.** [Your Plain Bible](https://vidiq.com/youtube-stats/channel/@yourplainbible/) got 308,000 views in November with "The Book of Enoch Explains Who Zeus Really Was". Its December videos got 90 to 272.
@@ -65,7 +67,7 @@
 | Approved once you apply | Somewhat better than even | 46% of faceless history channels in that November dataset; a real voice and a different subject each time should help |
 | Approved and showing ads within 21 days | Under 10% | Review officially takes about a month |
 
-These are judgements, not measurements. The samples are small, and winners are easier to find than failures.
+These are judgements, not measurements. The samples are small, and winners are easier to find than failures. I measured the failure rate for the simulation format (27 of 51 channels), but not for this niche.
 
 **"YouTube pushes your first video instantly" is mostly a myth.** The typical first long video from a new channel gets [180 views in its first month](https://vidiq.com/research/youtube-first-10-videos-study/). It does happen when a video meets demand that already exists, which is why the first episode is Enoch.
 
@@ -82,7 +84,7 @@ These are judgements, not measurements. The samples are small, and winners are e
 
 ## What could prove me wrong
 
-- **Interest in Enoch jumped this December.** It may cool. That's why only 2 of the first 4 episodes depend on it.
+- **Interest in Enoch jumped this December.** It may cool. That's why only the first two of the ten episodes depend on it.
 - **Approval is the biggest unknown.** Which channels YouTube has approved is private. vidIQ labels 11 of the 14 bigger ancient-text channels "Not monetized", which worried me, so I tested the label. It appears on channels with one subscriber, and other channels show "earnings" within days of launching, so it can't be reading approval. I don't know what it does measure. Deep Past stopped after three weeks, and I can't tell you why.
 - **"Fall asleep to..." titles are a known trap.** One large channel lost its ads with that fixed title over slideshow visuals. Ours never use it.
 - **One of my own research tracks ranked this niche fourth**, behind simulations, animal rankings and money explainers, because those reach big numbers faster. I went the other way because simulations are already flooded, animal rankings need drawn animation, and money advice is where YouTube is strictest about AI personas.

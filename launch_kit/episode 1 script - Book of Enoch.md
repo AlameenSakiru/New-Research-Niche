@@ -11,7 +11,7 @@
 - Record each numbered section as its own file (`01.wav`, `02.wav` and so on). A mistake then costs you one section, not the whole hour.
 - Lines starting with `[show` are for the screen. Don't read them.
 - The "I" lines ("my favourite moment", "I've always thought") are spoken as you. Change any that aren't true for you.
-- Check the 15 quoted lines at the bottom against the free text first. This channel lives on being right.
+- The quotes have been checked against the original. If you change a quoted line, check it again. This channel lives on being right.
 
 ---
 
@@ -391,11 +391,21 @@ And that's the last line of the Book of Enoch. Days and seasons. It ends where i
 
 You've now heard the whole book, or the shape of all of it. So you can do something most people can't. When somebody tells you what the Book of Enoch says, you can ask them which chapter.
 
-There are no aliens in it. There are angels, and they're frightening enough.
+Here are the things people ask about most.
 
-There's no list of hidden marks on certain people, whatever the thumbnails say.
+Mermaids. Nearly. Chapter nineteen says that the women who went with the angels will turn into sirens. That's one line. Sirens turn up once more, much later, sighing, and then they're gone.
 
-It doesn't give a date for the end of the world. It gives ten weeks, and won't tell you how long a week is.
+Dogs. Yes, but only in the dream, where they're one of the nations that attack the sheep.
+
+Cremation. Not one word.
+
+Zeus. He isn't in it.
+
+Aliens. No. There are angels, and they're frightening enough.
+
+A list of hidden marks on certain people. No, whatever the thumbnails say.
+
+The date of the end of the world. It gives you ten weeks, and won't tell you how long a week is.
 
 And nobody ripped it out of your Bible. It got lost, slowly, the way most old books get lost, because people stopped copying it. Except in one place, where they didn't.
 
@@ -409,27 +419,12 @@ Thank you for sitting up with me. Goodnight.
 
 ---
 
-## Check these before you record
+## Sources and checks
 
-I wrote the retelling from the R. H. Charles translation. The free text is at Project Gutenberg, book number 77935 (*The Book of Enoch*, 1917). I couldn't open that page from here, so please compare these 15 quoted lines with it:
+Retold from *The Book of Enoch*, translated by R. H. Charles (1917), free at Project Gutenberg, book 77935. Put that in the video description.
 
-| Line in the script | Where |
-|---|---|
-| "I fear ye will not indeed agree to do this deed..." | 6:3 (wording confirmed by search) |
-| "And Azazel taught men to make swords, and knives, and shields, and breastplates" | 8:1 (confirmed by search) |
-| "Then the earth laid accusation against the lawless ones." | 7:6 |
-| "Bind Azazel hand and foot, and cast him into the darkness" | 10:4 |
-| "Then I went and spoke to them all together, and they were all afraid..." | 13:3 |
-| "You should intercede for men, and not men for you" | 15:2 |
-| "Say to them therefore: You have no peace." | 16:4 |
-| "Its fruit is like the clusters of the vine, very beautiful..." | 32:4 (mostly confirmed by search) |
-| "And there I saw One who had a head of days..." | 46:1 |
-| "And he instructed mankind in writing with ink and paper" | 69:9 |
-| "Woe to you, ye rich, for ye have trusted in your riches" | 94:8 |
-| "Even so sin has not been sent upon the earth, but man of himself has created it" | 98:4 |
-| "And when he opened his eyes, he lighted up the whole house like the sun" | 106:2 |
-| "days and seasons are prescribed for them" | 108:15 |
-| Genesis 5:24, "And Enoch walked with God: and he was not; for God took him" | King James Version |
+All 14 lines quoted from Enoch, and Genesis 5:24 from the King James Version, were compared word for word with the Project Gutenberg texts on 22 December 2026, and they match. Charles prints the names with accents (Azâzêl, Semjâzâ); the script leaves them off. The retelling was also checked against the passages it covers: the fourteen trees, the giants, the seventy generations, the seven stars, the hollow places, Abel, the two monsters, the frost and the hail, writing, the calendar, the grandfather, the animals, the shepherds, the strange baby, the sirens.
 
-Facts already checked against other sources: Bruce's three copies in 1773, the 1821 English translation, the Parables missing from the Dead Sea Scrolls, the Council of Nicaea not setting the list of books, the tree in chapter 32, Abel's voice in chapter 22, Noah's birth in chapter 106, and the Ge'ez opening line.
-"Eleven Aramaic copies" is my own count from two scholarly editions: seven scrolls (4Q201, 202, 204, 205, 206, 207, 212) plus the four calendar scrolls (4Q208 to 4Q211).
+The section "What isn't in it" was checked by searching the whole text: "sirens" appears twice, "dogs" only in the animal dream, and there is nothing on cremation, hidden marks, Zeus or aliens.
+
+Other facts: Bruce's three copies in 1773 and the 1821 English translation (library and catalogue records), the Parables missing from the Dead Sea Scrolls, the Council of Nicaea not setting the list of books, and the Ge'ez opening line, each confirmed in at least one independent source. "Eleven Aramaic copies" is a count from two scholarly editions: seven scrolls (4Q201, 202, 204, 205, 206, 207, 212) plus the four calendar scrolls (4Q208 to 4Q211).

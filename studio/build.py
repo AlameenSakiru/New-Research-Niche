@@ -357,7 +357,8 @@ def timeline(sec, dur):
                     parts = [" ".join(s[:i + 1]), " ".join(s[i + 1:])]
                     break
         for p in parts:
-            if buf and sum(words(x) for x in buf) + words(p) > 78:
+            tall = sum(math.ceil(len(x) / 52) * 74 + 34 for x in buf + [p])      # rough height of the page in pixels
+            if buf and (sum(words(x) for x in buf) + words(p) > 78 or tall > 720):
                 flush()
             buf.append(p)
     flush()
