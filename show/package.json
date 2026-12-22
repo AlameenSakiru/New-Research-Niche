@@ -1,0 +1,9 @@
+{
+ "name": "united-mistakes",
+ "private": true,
+ "description": "Cartoon engine: US states as characters. Everything is drawn, animated and scored from code.",
+ "dependencies": {
+  "@napi-rs/canvas": "1.2.1",
+  "opentype.js": "2.0.2"
+ }
+}
