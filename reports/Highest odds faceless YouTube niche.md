@@ -85,7 +85,7 @@ So we publish three episodes, then look. If one of them is heading for 15,000 vi
 | When | You | Me |
 |---|---|---|
 | Now to 26 Dec | Create the channel, verify your phone, turn on 2-Step Verification | Finish episode 1 |
-| 26 Dec to 5 Jan | Upload, answer comments | A long video every two days, one Short a day. Episode 3 uses countries instead of states, so we can compare |
+| 26 Dec to 5 Jan | Upload, answer comments | A long episode every two days, no Shorts. Episode 3 uses countries instead of states, so we can compare |
 | 5 to 16 Jan | Same | More of whichever episode type wins |
 | By 31 Jan | Apply for monetization. AdSense needs you to be 18, or a parent's account | |
 

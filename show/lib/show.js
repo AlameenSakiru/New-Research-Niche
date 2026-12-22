@@ -1,6 +1,8 @@
 // Timeline + stage: write a scene as a list of beats, get deterministic frames (any frame can be drawn on its own)
 const D=require('./draw.js'),{INK,TAU,clamp,lerp,mix,rng,text,width,wrap,rr}=D;
 const EASE={lin:t=>t,in:t=>t*t,out:t=>1-(1-t)*(1-t),io:t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2,back:t=>{const c=1.9;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)},el:t=>t===0||t===1?t:Math.pow(2,-9*t)*Math.sin((t*8-.75)*TAU/3)+1,bounce:t=>{const n=7.5625,d=2.75;return t<1/d?n*t*t:t<2/d?n*(t-=1.5/d)*t+.75:t<2.5/d?n*(t-=2.25/d)*t+.9375:n*(t-=2.625/d)*t+.984375}};
+// bigger states get deeper voices
+const pitch=k=>D.ST[k]?Math.round(lerp(390,96,clamp((D.BODY(k)-.5)/.92))*(.92+.16*rng(k.charCodeAt(0)*7+k.charCodeAt(1))())):220;
 class Show{
   constructor(){const v=process.env.VOICE;this.real=v?JSON.parse(require('fs').readFileSync(v+'/durations.json')):{};this.now=0;this.tr={};this.steps={};this.audio=[];this.fx=[];this.lines=[];this.words=[];this.seed=1}
   key(id,p){return id+'.'+p}
@@ -13,13 +15,14 @@ class Show{
   wait(d){this.now+=d;return this}
   sfx(n,at=this.now,o={}){this.audio.push({t:+at.toFixed(3),n,...o})}
   // speech: a bubble over the speaker; mouth moves on the syllables; returns its length
-  say(who,s,{at=this.now,hold=.35,big=false,rate=1,wait=true,side=0}={}){const syl=[];let t=at+.06;for(const w of s.split(' ')){const n=Math.max(1,(w.toLowerCase().match(/[aeiouy]+/g)||[]).length);for(let i=0;i<n;i++){syl.push(+t.toFixed(3));t+=.125/rate}t+=/[.!?…]$/.test(w)?.3/rate:/,$/.test(w)?.17/rate:.045/rate}
+  say(who,s,{at=this.now,hold=.35,big=false,rate=1,wait=true,side=0,mute=false,cut=0}={}){const syl=[];let t=at+.06;for(const w of s.split(' ')){const n=Math.max(1,(w.toLowerCase().match(/[aeiouy]+/g)||[]).length);for(let i=0;i<n;i++){syl.push(+t.toFixed(3));t+=.125/rate}t+=/[.!?…]$/.test(w)?.3/rate:/,$/.test(w)?.17/rate:.045/rate}
     const real=this.real[this.lines.length+1];if(real){const k=(real-.06)/(t-at-.06);for(let i=0;i<syl.length;i++)syl[i]=+(at+.06+(syl[i]-at-.06)*k).toFixed(3);t=at+real} // a real recording sets the pace
-    const talk=t,end=t+hold;this.lines.push({who,s,a:at,talk,b:end,syl,big,side});this.audio.push({t:at,n:'voice',who,s,syl,id:this.lines.length});if(wait)this.now=end;return end-at}
+    const talk=t,end=t+hold;this.lines.push({who,s,a:at,talk,b:end,syl,big,side});if(cut){const c=at+cut;this.lines[this.lines.length-1].b=c;this.lines[this.lines.length-1].talk=Math.min(talk,c);for(let i=syl.length-1;i>=0;i--)if(syl[i]>c-.06)syl.splice(i,1);if(!syl.length)syl.push(at+.06);if(!mute)this.audio.push({t:at,n:'voice',who,s,syl,id:this.lines.length,p:pitch(who)});if(wait)this.now=c;return cut}
+    if(!mute)this.audio.push({t:at,n:'voice',who,s,syl,id:this.lines.length,p:pitch(who)});if(wait)this.now=end;return end-at}
   mouth(who,t){for(const l of this.lines)if(l.who===who&&t>=l.a&&t<l.talk){let m=0;for(const s of l.syl)if(t>=s&&t<s+.13)m=Math.sin((t-s)/.13*Math.PI);return .12+m*.75}return 0}
 }
 /* ---------- the canyon set ---------- */
-const U=130,LAVA=470; // px per letter, lava level below the cliff tops
+const U=130,LAVA=430; // px per letter, lava level below the cliff tops
 const P=rng(11),EMB=[...Array(46)].map(()=>[P(),P(),P(),P()]),BUB=[...Array(16)].map(()=>[P(),P(),P(),P()]);
 function sky(x,W,H,t,cx,dark=0){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,mix('#2a2560',INK,dark));g.addColorStop(.45,mix('#8a4a94',INK,dark));g.addColorStop(.72,mix('#ff8b6a',INK,dark*.7));g.addColorStop(1,'#ffc36b');x.fillStyle=g;x.fillRect(0,0,W,H);
   x.fillStyle='rgba(255,236,190,.9)';x.beginPath();x.arc(W*.76-cx*.02,H*.42,86,0,TAU);x.fill();x.fillStyle='rgba(255,236,190,.16)';x.beginPath();x.arc(W*.76-cx*.02,H*.42,150,0,TAU);x.fill();
