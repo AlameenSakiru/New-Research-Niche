@@ -54,6 +54,25 @@ These are my estimates. Behind them: about 5 to 7 of the 27 channels had both nu
 
 Approval comes after the numbers. YouTube says its review takes about a month. The youngest approved channel I found was 36 days old when I looked, and three of the seven youngest are about countries or flags. So a good result is hitting the numbers by mid-January and being approved in late January or February. Apply by **31 January**, because the hours needed double for new channels on 1 February.
 
+## How to make it as sure as possible
+
+Nobody can guarantee a YouTube channel. But we can find out quickly and cheaply whether ours will work, instead of hoping for months.
+
+**The one-week test.** I looked at the 11 new country channels where I could see every long video from the first one, once they had posted at least three:
+
+| One of the first three long videos reached 15,000 views | Channels | Over 1,000 subs now |
+|---|---|---|
+| Yes | 6 | 6 |
+| No | 5 | 1 (it grew through Shorts) |
+
+So we publish three episodes, then look. If one of them is heading for 15,000 views, we go all in. If none is, we change the episode type and have lost about a week and no money. It is a small sample, so treat it as a strong hint, not a law.
+
+**Then keep posting.** Of the new country channels with 30 or more uploads, 16 of 21 passed 1,000 subs. In the other niches it was 8 of 28, so volume only pays off in the right niche.
+
+**Take the first money level on the way.** At 500 subs, 3 recent uploads and 3,000 watch hours, YouTube opens tips and memberships. 21 of the 27 channels have passed 500 subs. Ads need the full 1,000 subs and 4,000 hours.
+
+**Never buy subscribers.** YouTube bans fake engagement, and it can cost you the channel.
+
 ## What could go wrong
 
 - **Copycats.** One hit format from early November was already flopping for the channels that copied it by mid-December. Starting this week matters more than polish.
@@ -70,7 +89,7 @@ Approval comes after the numbers. YouTube says its review takes about a month. T
 | 5 to 16 Jan | Same | More of whichever episode type wins |
 | By 31 Jan | Apply for monetization. AdSense needs you to be 18, or a parent's account | |
 
-If none of the first six long videos passes 5,000 views, we change the episode type. The backup is maths explained with pictures. Fewer newcomers make it there, but one new channel reached 10,200 subs with only 10 videos.
+The first check comes after three long videos (see the one-week test). The backup is maths explained with pictures. Fewer newcomers make it there, but one new channel reached 10,200 subs with only 10 videos.
 
 ## Episode ideas
 

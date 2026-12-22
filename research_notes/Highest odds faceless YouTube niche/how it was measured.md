@@ -25,3 +25,21 @@
 | "If your flag has this, you're out" rules | 13 | 7 | 2,800 | 7% |
 
 The two top rows share four videos. A later, wider search for US-state videos found weaker results outside these channels (about 500 to 35,000 views).
+
+## The first-three-videos test
+
+New country channels whose complete list of long videos (3+ minutes) was visible on 22 December, with at least three posted. Numbers are the views those first three videos have now.
+
+| Channel | First three long videos | Subs |
+|---|---|---|
+| BallticAnimation | 3,000 / 290,000 / 53,000 | 21,600 |
+| MapWise | 98,000 / 14,000 / 10,000 | 3,750 |
+| Ballmageddon | 52,000 / 29,000 / 36,000 | 8,200 |
+| Mr Orbix | 1,600 / 968 / 42,000 | 1,930 |
+| Nervy | 9,900 / 40,000 / 6,700 | 1,200 |
+| Crazy Balls | 19,000 / 410 / 12,000 | 7,330 |
+| Globe Balls (grew through Shorts) | 1,000 / 3,600 / 2,200 | 33,900 |
+| MapChronica | 1,300 / 1,000 / 675 | 864 |
+| Atlas Unhinged | 496 / 1,000 / 2,300 | 674 |
+| Globe Mapa (14 days old) | 6,400 / 3,100 / 2,400 | 652 |
+| ConqueredBall (older account, new content) | 272 / 868 / 487 | 353 |
