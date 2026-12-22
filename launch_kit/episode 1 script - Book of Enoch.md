@@ -2,6 +2,7 @@
 
 **Title:** The Book of Enoch in Plain English (All 108 Chapters, First Line to Last)
 **Thumbnail words:** ENOCH / the whole book
+**Look:** oak
 **Length:** 40 to 45 minutes, read slowly (5,300 words)
 
 **Before you record**

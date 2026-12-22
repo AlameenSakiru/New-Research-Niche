@@ -7,6 +7,8 @@ Voice:     put studio/voice/01.wav, 02.wav ... (one file per numbered section; m
            Sections without a recording are timed by word count and left silent, so you can preview early.
 Pictures:  optional. Put studio/pictures/05-anything.jpg and it appears during section 5. Short clips work too
            (01-desk.mp4). Film your own lamp, desk and hands: it shows viewers and YouTube a real person made this.
+Look:      write "Look: lapis" near the top of the script (oak, lapis, reed, ember, ash or sand). Change it every
+           episode. YouTube has cut even hand-made channels whose videos all looked the same.
 Options:   --only 1,2     build just those sections        --preview   small and fast
            --out file.mp4 where to save                    --no-room   leave out the quiet fireside sound
 
@@ -24,7 +26,28 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "cache")
 W, H, FPS, LOOP_S, LOOP_FPS, WPM = 1920, 1080, 25, 16, 12.5, 125
-CREAM, GOLD, DIM = (243, 232, 211), (214, 176, 116), (150, 122, 84)
+# Give every episode its own look, so no two videos on the channel feel like the same template.
+# Write "Look: lapis" near the top of the script. Values: table colour, main text, accent, faint text.
+LOOKS = {
+    "oak":   ((66, 45, 29), (243, 232, 211), (214, 176, 116), (150, 122, 84)),
+    "lapis": ((27, 40, 78), (238, 236, 226), (226, 184, 96), (126, 138, 176)),
+    "reed":  ((44, 56, 38), (240, 236, 214), (206, 190, 112), (130, 142, 106)),
+    "ember": ((78, 27, 20), (246, 230, 212), (232, 160, 92), (170, 108, 84)),
+    "ash":   ((52, 53, 56), (236, 234, 230), (222, 150, 84), (134, 132, 130)),
+    "sand":  ((196, 166, 122), (52, 32, 18), (122, 48, 22), (124, 98, 66)),
+}
+LOOK = "oak"
+TABLE, CREAM, GOLD, DIM = LOOKS[LOOK]
+
+
+def set_look(name):
+    global LOOK, TABLE, CREAM, GOLD, DIM
+    if name not in LOOKS:
+        sys.exit(f"Unknown look '{name}'. Choose one of: {', '.join(LOOKS)}")
+    LOOK = name
+    TABLE, CREAM, GOLD, DIM = LOOKS[name]
+
+
 F = lambda *n: [os.path.join(HERE, "fonts", x + ".woff") for x in n]
 STACK = {
     "serif": F("eb-garamond-latin-400-normal", "eb-garamond-latin-ext-400-normal"),
@@ -126,12 +149,13 @@ def surface(kind, text, centre=400, room=560):
     elif kind in ANCIENT:
         colour, relief, ink = (206, 170, 118), b * .55 + fine * .30, .80
     else:
-        colour, relief, ink = (66, 45, 29), b * .5 + fine * .35, 0
+        colour, relief, ink = TABLE, b * .5 + fine * .35, 0
     gx, gy = np.roll(relief, -2, 1) - np.roll(relief, 2, 1), np.roll(relief, -2, 0) - np.roll(relief, 2, 0)
     for g in (gx, gy):                                                          # no seam where the texture wraps round
         g[:3], g[-3:], g[:, :3], g[:, -3:] = 0, 0, 0, 0
     base = (.70 + .42 * b) * (1 - ink * dep)
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    floor = .72 if kind == "table" and LOOK == "sand" else .12                       # dark ink needs a page that stays light
     dither = (np.random.default_rng(1).random((H, W, 1)).astype(np.float32) - .5) * 1.6   # stops banding in the dark
 
     def lit(turn):
@@ -140,7 +164,7 @@ def surface(kind, text, centre=400, room=560):
         power = .97 + .020 * math.sin(7 * a) + .014 * math.sin(17 * a + 1) + .010 * math.sin(31 * a + 2)
         dx, dy = (xx - lx) / W, (yy - ly) / W
         r = np.sqrt(dx * dx + dy * dy) + .10
-        shade = np.clip(1 + (gx * dx + gy * dy) / r * 2.6, .12, 2.0) * np.clip(1.42 - 1.5 * (r - .10), .12, 1.35) * power
+        shade = np.clip(1 + (gx * dx + gy * dy) / r * 2.6, .12, 2.0) * np.clip(1.42 - 1.5 * (r - .10), floor, 1.35) * power
         return np.clip((base * shade)[..., None] * np.array(colour, np.float32) + dither, 0, 255).astype(np.uint8)
     return lit
 
@@ -159,7 +183,7 @@ def surface_loop(kind, text, path):
 
 def loop(kind, text=""):
     os.makedirs(CACHE, exist_ok=True)
-    key = hashlib.sha1(f"v4|{kind}|{text}|{LOOP_S}|{LOOP_FPS}".encode()).hexdigest()[:12]
+    key = hashlib.sha1(f"v5|{kind}|{text}|{LOOP_S}|{LOOP_FPS}|{TABLE if kind == 'table' else ''}".encode()).hexdigest()[:12]
     p = os.path.join(CACHE, f"{kind}-{key}.mp4")
     if not os.path.exists(p):
         surface_loop(kind, text, p + ".part.mp4")
@@ -214,7 +238,7 @@ def draw_map(which):
         else:
             d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=(40, 24, 12))
             dx, dy, anchor = {"r": (18, 12, "l"), "up": (0, -20, "m")}.get(side, (-18, 12, "r"))
-            put(d, x + dx, y + dy, name, "serif", 36, CREAM if side == "sea" else (46, 28, 14), anchor)
+            put(d, x + dx, y + dy, name, "serif", 36, (243, 232, 211) if side == "sea" else (46, 28, 14), anchor)
     return big
 
 
@@ -241,8 +265,8 @@ def overlay(kind, a):
             put(d, W / 2, y + i * 94, l, "serif", 70, CREAM)
         put(d, W / 2, y + len(L) * 94 + 22, a[1].upper(), "caps", 26, GOLD)
     elif kind in ANCIENT:
-        put(d, W / 2, 930, a[1], "serif", 62, CREAM)
-        put(d, W / 2, 1004, a[2].upper(), "caps", 25, GOLD)
+        put(d, W / 2, 930, a[1], "serif", 62, (243, 232, 211))
+        put(d, W / 2, 1004, a[2].upper(), "caps", 25, (214, 176, 116))
         im = shade_bottom(im, 760)
     elif kind == "map":
         im = draw_map(a[0])
@@ -436,6 +460,8 @@ def main():
     ap.add_argument("--no-room", action="store_true")
     ap.add_argument("--out", default="")
     a = ap.parse_args()
+    look = re.search(r"^\W*Look:\W*(\w+)", open(a.script, encoding="utf8").read(), re.M | re.I)
+    set_look(look[1].lower() if look else "oak")
     only = {int(x) for x in a.only.split(",") if x}
     secs = [s for s in parse(a.script) if not only or s[0] in only]
     if not secs:
@@ -463,7 +489,7 @@ def main():
             audio.append((v, d + 1.6))
             print(f"section {s[0]:>2}  {d/60:5.1f} min  {len(part):>3} scenes  {'voice: ' + os.path.basename(v) if v else 'no recording yet'}")
         need = {("table", "")} | {(x[0][1], x[0][2][0]) for x in scenes if x[0][0] == "cue" and x[0][1] in ANCIENT}
-        with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:
+        with ProcessPoolExecutor(min(4, os.cpu_count() or 1), initializer=set_look, initargs=(LOOK,)) as ex:
             list(ex.map(loop, *zip(*need)))
         with ThreadPoolExecutor(max(1, (os.cpu_count() or 2) // 2)) as ex:
             files = list(ex.map(scene_video, [(i, s, tmp, size, preset) for i, s in enumerate(scenes)]))

@@ -25,22 +25,27 @@ These are the steps that can quietly cost you days.
 
 Episode 1 goes out Sunday 27 December. Ten videos by 16 January.
 
-| # | Date | Title | Thumbnail words | Why this one |
-|---|---|---|---|---|
-| 1 | Sun 27 Dec | The Book of Enoch in Plain English (All 108 Chapters, First Line to Last) | ENOCH / the whole book | Best-proven opener. New channel Scrolls & Sagas got 907,000 views with it as its first long video; others got 23,000 to 107,000 |
-| 2 | Wed 30 Dec | Every New Year, Babylon Slapped Its King Until He Cried | THEY SLAPPED THE KING | Timely, true and strange. Deep Past's Babylon videos got 55,000 to 610,000 |
-| 3 | Fri 1 Jan | The Epic of Gilgamesh: The King Who Went Looking for a Way Not to Die | GILGAMESH / the whole story | 1.37M views for Deep Dive History |
-| 4 | Sun 3 Jan | The Book of Giants, the Dead Sea Scroll Told by the Monsters | THE GIANTS SPEAK | 94,000 and 24,000 for The Bedside Historian; natural follow-up to Enoch |
-| 5 | Tue 5 Jan | The Flood Story That's Older Than Noah's, Told in Full | BEFORE NOAH | Deep Past's best video (610,000) was on what came before the Bible |
-| 6 | Thu 7 Jan | What the Sumerians Said Happens After You Die | THE HOUSE OF DUST | 123,000 for Deep Past on the same question |
-| 7 | Sat 9 Jan | A Computer Read a Burnt Scroll. This Is What It Says | IT CAN BE READ | Real 2026 news (Herculaneum), and the honest answer to all the "AI translated" fakes. Untested, so treat it as an experiment |
-| 8 | Mon 11 Jan | The King Who Interviewed Demons: The Testament of Solomon | 36 DEMONS | 88,000 for The Bedside Historian on the books of Solomon |
-| 9 | Wed 13 Jan | What Happened to Adam and Eve After Eden? | AFTER EDEN | 119,000 and 274,000 for Scrolls & Sagas on the lost Genesis books |
-| 10 | Sat 16 Jan | Your First Night in the Egyptian Afterlife, Hour by Hour | THE FIRST NIGHT | Egypt is a steady draw, and a different world from the first nine |
+| # | Date | Title | Thumbnail words | Look | Why this one |
+|---|---|---|---|---|---|
+| 1 | Sun 27 Dec | The Book of Enoch in Plain English (All 108 Chapters, First Line to Last) | ENOCH / the whole book | oak | Best-proven opener. New channel Scrolls & Sagas got 907,000 views with it as its first long video; others got 23,000 to 107,000 |
+| 2 | Wed 30 Dec | Babylon's New Year Instructions: Slap the King Until He Cries | SLAP THE KING | lapis | Timely, true and strange. Deep Past's Babylon videos got 55,000 to 610,000 |
+| 3 | Fri 1 Jan | The Epic of Gilgamesh: The King Who Went Looking for a Way Not to Die | GILGAMESH / the whole story | sand | 1.37M views for Deep Dive History |
+| 4 | Sun 3 Jan | The Book of Giants, the Dead Sea Scroll Told by the Monsters | THE GIANTS SPEAK | ember | 94,000 and 24,000 for The Bedside Historian; natural follow-up to Enoch |
+| 5 | Tue 5 Jan | The Flood Story That's Older Than Noah's, Told in Full | BEFORE NOAH | reed | Deep Past's best video (610,000) was on what came before the Bible |
+| 6 | Thu 7 Jan | What the Sumerians Said Happens After You Die | THE HOUSE OF DUST | ash | 123,000 for Deep Past on the same question |
+| 7 | Sat 9 Jan | A Computer Read a Burnt Scroll. This Is What It Says | IT CAN BE READ | oak | Real 2026 news (Herculaneum), and the honest answer to all the "AI translated" fakes. Untested, and I still have to research what the scroll says, so treat it as an experiment |
+| 8 | Mon 11 Jan | The King Who Interviewed Demons: The Testament of Solomon | 36 DEMONS | lapis | 88,000 for The Bedside Historian on the books of Solomon |
+| 9 | Wed 13 Jan | After Eden: The Lost Book of What Adam and Eve Did Next | AFTER EDEN | sand | 119,000 and 274,000 for Scrolls & Sagas on the lost Genesis books |
+| 10 | Sat 16 Jan | Your First Night in the Egyptian Afterlife, Hour by Hour | THE FIRST NIGHT | reed | Egypt is a steady draw, and a different world from the first nine |
 
-Next in line, chosen by what viewers ask for in the comments: Ramayana (238,000 for Deep Dive History), Shahnameh, Popol Vuh, Sundiata, Beowulf, the Book of Jubilees. Searches turned up only fragments, old audiobooks or short versions of most of these.
+Next in line, chosen by what viewers ask for in the comments:
 
-The titles are deliberately different shapes. In the November 2026 enforcement wave, titles built from one formula were the most common reason channels lost their ads.
+- **Ibn Fadlan's report on the Vikings (922 AD)** and **the travels of Ibn Battuta.** Islamic stories were the friendliest topic to newcomers in the data: 8 of the 12 successful channels there started since July.
+- **Ramayana** (238,000 for Deep Dive History), **Shahnameh, Popol Vuh, Sundiata, Beowulf.** For the *Shahnameh* and *Popol Vuh* I found only single episodes, a lecture series and an old audiobook.
+
+**The title rule:** a famous book gets a promise to tell all of it. A lesser-known one leads with the strangest true thing inside. Plain retellings of obscure myths are where channels in this niche stall.
+
+The titles are deliberately different shapes, and none of them ends in a question (those did about 18% worse than average in a study of 4 million uploads). In the November 2026 enforcement wave, titles built from one formula were the most common reason channels lost their ads.
 
 ## How we split the work
 
@@ -80,7 +85,7 @@ Trust the Earn tab, not the public view count. Since August, public views count 
 About half of faceless history channels get monetized, so treat every upload as part of your application. The reviewer looks at your newest videos, your most-viewed ones, your titles, your thumbnails and your About page.
 
 - **Show there's a person.** Open with your own lamp and desk, speak in your own voice, and say in the description that you researched and read it.
-- Every episode is a different book, a different place and a different kind of title.
+- Every episode is a different book, a different place, a different kind of title and a different look. One hand-made, human-voiced channel was reportedly cut for using the same colours, glowing maps and text boxes in every video.
 - **Never title anything "Fall asleep to..."** That exact formula has cost a big channel its ads.
 - Leave mid-roll ads off at first, even after approval. Loud breaks are the top complaint about calm videos.
 - Retell in your own words. Quote only from old, public-domain translations, and name the translator on screen.

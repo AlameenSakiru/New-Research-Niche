@@ -135,7 +135,7 @@ Source for each row is the linked vidIQ page.
 - **Subscribers are the harder half of the ad-revenue bar.** For 27 long-form channels with a snapshot around day 17 to 24, the median was about 175 views per subscriber (range roughly 50 to 900). That suggests about 175,000 views for 1,000 subscribers, and anywhere from 70,000 to 750,000 is normal. (My estimate.)
 - **Watch hours usually arrive with the hit.** 4,000 hours is 240,000 minutes: 48,000 views at 5 minutes watched each, or 24,000 at 10 minutes. (My estimate.)
 - **Many hits do not repeat.** Nine of the 74 channels had an earlier hit but got under 6,000 views from everything uploaded in the last 28 days: @triviasquare (2.94M hit), @quizrhinoofficial (1.59M), @ottomandays (653K), @mindsinminuts (586K), @medievaltimesdiscover (491K), @agingdecoded28 (389K), @pennyexplainsfinance (one upload), @dr.roberthayes-d6n (256K) and @thestoicmethod-c5m.
-- **@qabasanime needs caution.** It had 8,250 subscribers on only 27,373 total views on 30 October, about 3 views per subscriber. That points to an audience brought from another platform, promotion, or bought subscribers. Its later growth (17.5M views) looks real.
+- **@qabasanime needs caution.** It had 8,250 subscribers on only 27,373 total views on 30 October, about 3 views per subscriber. That points to an audience brought from another platform, promotion, or bought subscribers. Its later views (17.5M in total) are large enough that the format itself seems to work.
 
 ### Gaps
 - No channel-level confirmation of who is in the Partner Program. vidIQ's revenue figures are modelled and appear for channels that may not be monetized.
@@ -164,8 +164,8 @@ The newest format with real numbers is the long "I simulated…" documentary, wh
 - In vidIQ's study of over 4 million 2026 uploads, "caught on camera" titles did more than 4 times average and "turning X into Y" more than 3 times. Titles ending in a question did 0.82 times average — [vidIQ, July 2026](https://vidiq.com/research/youtube-title-formulas-study/)
 
 ### Inferences
-- The common thread is a specific promise the viewer can picture, with visuals the maker generated. None of the strongest new formats depends on stock footage.
-- "I simulated…" went from two leaders to at least 15 copies in about four weeks. First movers took most of the views, and late zombie copies are already flopping. A new entrant needs a different subject, not another zombie or planet run.
+- The common thread is a specific promise the viewer can picture. Judging by titles and descriptions, the leaders mostly use visuals they generated themselves (simulations, drawings, 3D), but I did not watch the videos.
+- "I simulated…" is filling up fast: at least 11 of the channels above were created between 22 November and 8 December 2026. First movers took most of the views, and late zombie copies are already flopping. A new entrant needs a different subject, not another zombie or planet run.
 
 ### Gaps
 - I could not date the very first video in the simulation format, so it may have older roots.
@@ -281,9 +281,9 @@ There is one clear recent winner and one near neighbour, but most new entrants s
 | [@AncestralTale-d7o](https://www.youtube.com/@AncestralTale-d7o) | 23 Apr 2026 | 323 | 52K | 78 | **Flop.** African folktales, median 98 views |
 
 - Slightly older: [@picversion](https://vidiq.com/youtube-stats/channel/@picversion/) (March 2026) has 13.9K subscribers from 11 videos, led by a 280-minute "Book of Genesis" film at 857K. [@faithfulwithrest](https://vidiq.com/youtube-stats/channel/@faithfulwithrest/) (February) got 486K on "Fall Asleep Without Worry… Jesus Is With You" and has not uploaded since 6 October.
-- Demand signal for Enoch: "Fall Asleep to Enoch's Watchers", 192 minutes, got 169K views in about three weeks on [The Bedside Historian](https://www.youtube.com/watch?v=UyoOUsF74FM), an account dating from 2007 with 8,310 subscribers. The linked video is a related Enoch upload I found by search, not necessarily the same one.
+- Demand signal for Enoch: "Fall Asleep to Enoch's Watchers", 192 minutes, got 169K views in about three weeks on [The Bedside Historian](https://www.youtube.com/watch?v=bCX30o051mQ). That account dates from 2007 and has 8,310 subscribers, so it is not a new channel.
 - **Rejection signs:** "unsatisfying" was a leading reason in November, reported as hitting AI-voice story channels, sleep music and Bible/mythology channels with long, low-variation videos — [AGI Hunt](https://agihunt.info/en/p/1a2409aa1347d12addab4b8dbae) (search summary). It counts 97 such cases where BuildTuber counts 109.
-- One hand-made channel with human narration was also removed, for using the same palette, glowing maps and text boxes in every video. It won on appeal — [AGI Hunt](https://agihunt.info/en/p/1a2409aa1347d12addab4b8dbae) (search summary)
+- One hand-made channel with human narration was also removed, for using the same palette, glowing maps and text boxes in every video. The summary I saw does not make clear whether its appeal succeeded — [AGI Hunt](https://agihunt.info/en/p/1a2409aa1347d12addab4b8dbae) (search summary)
 - **Approval signs:** creators publicly reinstated in the same fortnight included a Bible animation channel and a folklore channel — [BuildTuber](https://buildtuber.com/blog/youtube-demonetization-study-265-channels) (vendor, search summary)
 - About 32% of the Christianity channels Nichelix tracks are listed as monetized — [Nichelix](https://nichelix.com/youtube-niche-ideas) (vendor, search summary; unclear whether that covers only new channels)
 - @sleepyukhistory ("Before the Vikings There Was a Civilization in Scotland So Advanced…") lost 3.45 million views from its public total in November 2026, which usually means older videos were deleted or hidden. Its last upload was 11 November — [vidIQ](https://vidiq.com/youtube-stats/channel/@sleepyukhistory/)
