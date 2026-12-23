@@ -66,7 +66,7 @@ def fx(e, vd):
     if n == "kick": return many([(0, thump(190, 70, .16, 24)), (0, air(800, 4000, .03, .001, .02) * .4)], .2) * .75
     if n == "bonk": return many([(0, tone(430, .3, 17) + .6 * tone(655, .3, 24)), (0, thump(220, 90, .12, 30)), (.03, np.sin(TAU * np.cumsum(300 + 90 * np.sin(TAU * 21 * T(.4))) / SR) * np.exp(-T(.4) * 8) * .35)], .5) * .5
     if n == "net": return swoosh(.35, 1500, 4000, .35)
-    if n == "crack": return many([(0, air(700, 8000, .05, .001, .04)), (.05, air(400, 5000, .12, .001, .1) * .8), (0, thump(120, 40, .5, 8)), (.17, air(900, 6000, .06, .001, .05) * .6)], .6) * .8
+    if n == "crack": return many([(0, thump(105, 36, .6, 7)), (0, air(180, 1500, .22, .012, .18) * .9)] + [(.06 + q * .055 + R.uniform(0, .03), air(260, 2200, .07, .006, .06) * R.uniform(.25, .7)) for q in range(9)], .9) * .8       # rock breaking and crumbling
     if n in ("ting", "shutter", "blink"): return tone(3520, .7, 8) * .1 + tone(5270, .7, 11) * .05 if n == "ting" else many([(0, air(2500, 12000, .012, .001, .008)), (.05, air(1800, 9000, .016, .001, .012) * .8)], .1) * .5 if n == "shutter" else many([(0, S0.marimba(1568, .2)), (.12, S0.marimba(1976, .2))], .4) * .28
     if n == "sip": t = T(.5); return filt(nz(len(t)), (900, 3600), "band") * (.4 + .6 * np.abs(np.sin(TAU * 13 * t))) * np.linspace(.4, 1, len(t)) * env(len(t), .05, .06) * .3
     if n == "slideup": t = T(.85); return sweep(480 * 3.2 ** (t / .85) * (1 + .012 * np.sin(TAU * 7 * t))) * env(len(t), .03, .08) * .15
@@ -94,7 +94,7 @@ def fx(e, vd):
 
 
 # how loud each effect should feel (the loudest fifth of a second, ear-weighted). Voices sit around -18
-TARGET = dict(crack=-14, scratch=-17, hiss=-22, clunk=-14, launch=-15, click=-16, gulp=-20, page=-23, pss=-21, ow=-21, popcorn=-15, blub=-22, splash=-16.5, bonk=-15, wipe=-20, blink=-21, whistle=-20, true=-22, chomp=-17, grab=-18, ding=-20, book=-19, zip=-24,
+TARGET = dict(crack=-17, scratch=-17, hiss=-22, clunk=-14, launch=-15, click=-16, gulp=-20, page=-23, pss=-21, ow=-21, popcorn=-15, blub=-22, splash=-16.5, bonk=-15, wipe=-20, blink=-21, whistle=-20, true=-22, chomp=-17, grab=-18, ding=-20, book=-19, zip=-24,
               squeak=-20, whoosh=-20, tada=-18, ref=-19, kick=-18, pour=-20, cheer=-18, womp=-18, slip=-20, kernel=-18, net=-23, slideup=-21, stomp=-17, crunch=-20, shutter=-24, tick=-21, thud=-18, rumble=-22, sip=-21, note=-21, choir=-19, flop=-20, breath=-24,
               boing=-22, hit=-15, creak=-22, land=-23, pull=-21, heart=-20, cricket=-26, ting=-23, drumroll=-21, pop=-25, bugle=-18, step=-34)
 HP, SH = butter(2, 120 / (SR / 2), "high", output="sos"), butter(1, 1800 / (SR / 2), "high", output="sos")

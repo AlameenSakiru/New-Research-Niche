@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 node_modules
+
+# finished videos are sent directly, not stored here
+videos/*/final/*.mp4
