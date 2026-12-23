@@ -49,9 +49,9 @@ S.cut(CH.x,-150,1.95);S.music('sneaky');{const at=S.now,d=say('DC',"You can't ju
 S.music('stop');S.cut(0,-62,1);say('DC','Hands up for Rhode Island.',{hold:.15});S.cam(0,170,1.7,1.5);S.sfx('cricket');wait(.7);P('RI',{pose:'up',face:'happy',open:true});S.sfx('squeak');S.set('score',{b:'1'});wait(1.0);
 S.cut(0,-80,1.75);say('DC',"Forty-nine to one. The cone's in.",{hold:.05});P('RI',{pose:null,face:'sad'});
 {const at=S.now,all=S.cast.filter(k=>ST[k]&&k!=='RI'&&k!=='DC');S.music('party',at,{off:.45});S.cut(215,95,1.22);all.forEach((k,i)=>{const a=i*2.4,r=120+(i%7)*62;const x=215+Math.cos(a)*r*1.7+(Math.cos(a)>0?90:-90),y=150+(i%5)*50;S.go(k,x,.4+(i%5)*.05,{y:k==='TX'||k==='CA'?200:y,sc:k==='TX'||k==='CA'?1.15:.75+(i%5)*.08,at});P(k,{face:'happy',pose:i%2?'up2':'lift'},at+.3);S.set(k,{cheer:36},at+.45)});S.set('CONE',{cheer:52},at+.4);S.go('RI',-330,.35,{y:405,at:at+.12});P('RI',{face:'shock'},at+.12);P('RI',{face:'sad'},at+.7);S.confetti(at+.35,4.6);wait(.45);S.shout('CONE! CONE! CONE!',{beat:.66,y:215,size:190,hold:.1})}
-S.cut(-330,215,2.05);S.cam(-330,205,2.2,4.5,S.now,'lin');P('RI',{eyes:[.8,0]});wait(.25);P('RI',{eyes:null});say('RI',"That's okay. I'll... keep score.",{hold:.35});S.go('RI',-760,1.3,{y:420});P('RI',{face:'sad'});S.sfx('womp');wait(1.0);
+S.cut(-330,215,2.05);S.cam(-330,205,2.2,4.5,S.now,'lin');P('RI',{eyes:[.8,0]});wait(.25);P('RI',{eyes:null});say('RI',"That's okay. I'll... keep score.",{hold:.35});S.go('RI',-760,1.3,{y:420});P('RI',{face:'sad'});S.sfx('womp');wait(.8);
 /* title */
-S.wipe();wait(.35);S.mode('title');S.music('title');wait(2.75);S.wipe();wait(.35);S.mode('field');MARK.title=S.now-3.1;
+S.wipe();wait(.35);S.mode('title');S.music('title');wait(2.35);S.wipe();wait(.35);S.mode('field');MARK.title=S.now-3.1;
 
 /* ================= 2. THE BENCH ================= */
 mark('2 bench');chair1.b=S.now;
@@ -61,7 +61,7 @@ S.put('RI',BX,SEAT+30,{sc:3.0,z:70,face:'sad',eyes:[.6,.5]});S.put('DC',BX-330,3
 const PLAY=['TX','OH','NY','FL','CO','GA','IA','LA','MI','WA'];STATES.concat('CONE').forEach(k=>{if(k!=='RI')S.set(k,{cheer:0,on:PLAY.includes(k)||k==='CA'?1:0})});
 PLAY.forEach((k,i)=>{const cx=BX+90+(i%5)*210,y=70+(i%4)*32;S.put(k,cx,y,{sc:.62+(i%4)*.05,face:'happy'});P(k,{walk:true,open:true});S.fn(k,'x',60,u=>cx+Math.sin(u*(1.1+i*.07)+i*2)*230)});
 S.put('CA',BX+640,120,{sc:.72,face:'smug'});S.put('CONE',BX+1240,196,{sc:200});S.set('ball2',{on:1});
-S.music('lonely');S.cut(BX+60,210,1.95);wait(.55);S.cam(BX+690,226,1.72,2.5);for(let i=0;i<11;i++)S.sfx('note',S.now+.2+i*.19,{i:i%6,soft:1});wait(2.65);
+S.music('lonely');S.cut(BX+60,210,1.95);wait(.45);S.cam(BX+690,226,1.72,2.1);for(let i=0;i<11;i++)S.sfx('note',S.now+.15+i*.165,{i:i%6,soft:1});wait(2.2);
 S.cut(BX-110,150,1.42);P('RI',{eyes:null});say('DC','Is your name always that long?',{hold:.12});P('RI',{eyes:[.7,.6]});say('RI',"It's the only big thing I have.",{hold:.35});
 P('RI',{pose:'hold',eyes:[0,.7],face:'happy',open:true});S.set('book',{s:'shut'});S.sfx('book');S.cut(BX,170,2.35);wait(1.25);S.cut(BX-110,150,1.42);S.set('book',{s:'open'});S.sfx('page');say('DC','Nobody reads that.',{hold:.1});P('RI',{eyes:[-.2,.1]});
 S.cut(BX,140,2.0);{const at=S.now;say('RI',"I like to read things first. That's why I signed the Constitution last.",{hold:.25});S.fact('Rhode Island said no eleven times.',{at:at+3.6,side:'right'})}
