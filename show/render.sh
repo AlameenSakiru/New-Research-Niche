@@ -5,7 +5,7 @@ if [ -n "$3" ]; then export VOICE=$(realpath "$3"); python3 - "$VOICE" <<'P'
 import sys,os,re,json,subprocess
 d={}
 for f in os.listdir(sys.argv[1]):
-    m=re.fullmatch(r"(\d+)\.(wav|mp3|m4a)",f)
+    m=re.fullmatch(r"(\d+)\.(flac|wav|mp3|m4a)",f)
     if m: d[m[1]]=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",os.path.join(sys.argv[1],f)],capture_output=True,text=True).stdout)
 json.dump(d,open(os.path.join(sys.argv[1],"durations.json"),"w")); print(len(d),"recorded lines found")
 P

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Make the whole soundtrack from code: babble voices, effects and music. No samples, so nothing to license.
-   python3 sound.py events.json out.wav [voice_dir]   (voice_dir may hold real recordings named <line id>.wav/.mp3)"""
+   python3 sound.py events.json out.wav [voice_dir]   (voice_dir may hold real recordings named <line id>.flac/.wav/.mp3)"""
 import sys,json,os,subprocess,numpy as np
 from scipy.signal import lfilter,butter
 SR=44100; R=np.random.default_rng(7); TAU=2*np.pi
@@ -79,7 +79,7 @@ def main():
         if e['n']=='music': continue
         tgt=dry
         if e['n']=='voice':
-            tgt=vo; real=[os.path.join(vd,f"{e['id']}{x}") for x in('.wav','.mp3','.m4a') if vd and os.path.exists(os.path.join(vd,f"{e['id']}{x}"))]
+            tgt=vo; real=[os.path.join(vd,f"{e['id']}{x}") for x in('.flac','.wav','.mp3','.m4a') if vd and os.path.exists(os.path.join(vd,f"{e['id']}{x}"))]
             y=load(real[0])*.9 if real else voice(e)
         else: y=fx(e)
         a=int(e['t']*SR); y=y[:max(0,N-a)]; tgt[a:a+len(y)]+=y

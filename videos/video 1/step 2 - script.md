@@ -43,7 +43,15 @@
 
 **CALIFORNIA:** Exactly.
 
-*Fast picks: "New York." "Ohio." "Colorado." "Georgia." Each time, Rhode Island steps forward with a big smile. Each time, somebody else is picked.*
+*Now it goes fast. Each time, Rhode Island steps forward with a big smile. Each time, somebody else is picked.*
+
+**TEXAS:** New York.
+
+**CALIFORNIA:** Ohio.
+
+**TEXAS:** Colorado.
+
+**CALIFORNIA:** Georgia.
 
 **TEXAS:** Wyoming.
 
@@ -59,7 +67,9 @@
 
 *On screen: "TRUE. Delaware was the first state to say yes to the Constitution."*
 
-*Texas takes Vermont. One state is left. Rhode Island takes a deep breath and steps forward.*
+**TEXAS:** Vermont.
+
+*One state is left. Rhode Island takes a deep breath and steps forward.*
 
 **D.C.:** California, you're one player short.
 
@@ -331,7 +341,7 @@
 
 *All the states run across the name of the one they didn't pick.*
 
-**FLORIDA:** WOOOOO! AGAIN!
+**FLORIDA:** WOOOO-HOOOO! AGAIN!
 
 **WYOMING:** Wait for me! ...Anyone?
 
