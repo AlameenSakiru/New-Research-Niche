@@ -28,3 +28,7 @@ You chose **Version B**. All voices are AI and free.
 - Google plans to switch off the Version B model on 30 January 2027. Record the voices for the next episodes before that date, so the characters keep sounding the same.
 - The fast picks ("New York." "Ohio." and so on) are now real lines, so the script has 114 lines instead of 109.
 - Acting notes for every line are in `voices/acting.json`.
+- You approved Rhode Island, the twelve small characters and the crowd on 23 December 2026.
+- If we ever pay for voices: one video like this costs about 15 to 30 cents (Google charges $10 for 1 million sound tokens, and one second of sound is 25 tokens).
+- A Google AI Pro plan does not raise the key's daily limit. It includes $10 of Google Cloud credit a month, which can pay for a paid key, but Google asks for a prepayment first (usually $5, some people were asked for $30).
+- Google AI Pro also includes Google Flow Music with commercial use rights: an option for our theme song and background music.
