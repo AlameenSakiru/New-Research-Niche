@@ -4,7 +4,7 @@ const EASE={lin:t=>t,in:t=>t*t,out:t=>1-(1-t)*(1-t),io:t=>t<.5?2*t*t:1-Math.pow(
 // bigger states get deeper voices
 const pitch=k=>D.ST[k]?Math.round(lerp(390,96,clamp((D.BODY(k)-.5)/.92))*(.92+.16*rng(k.charCodeAt(0)*7+k.charCodeAt(1))())):220;
 class Show{
-  constructor(){const v=process.env.VOICE;this.real=v?JSON.parse(require('fs').readFileSync(v+'/durations.json')):{};this.now=0;this.tr={};this.steps={};this.audio=[];this.fx=[];this.lines=[];this.words=[];this.seed=1}
+  constructor(){const v=process.env.VOICE;const J=f=>{try{return JSON.parse(require('fs').readFileSync(v+'/'+f))}catch(e){return {}}};this.real=v?J('durations.json'):{};this.env=v?J('lips.json'):{};this.now=0;this.tr={};this.steps={};this.audio=[];this.fx=[];this.lines=[];this.words=[];this.seed=1}
   key(id,p){return id+'.'+p}
   get(id,p,t,def=0){const a=this.tr[this.key(id,p)];if(!a)return def;let v=null;for(const s of a){if(t<s.a)break;v=s}if(!v)return def;if(v.f)return v.f(Math.min(t,v.b)-v.a);return t>=v.b?v.to:lerp(v.from,v.to,EASE[v.e](clamp((t-v.a)/(v.b-v.a||1e-6))))}
   _push(id,p,s){const k=this.key(id,p),a=this.tr[k]||(this.tr[k]=[]);a.push(s);a.sort((x,y)=>x.a-y.a)}
@@ -17,9 +17,9 @@ class Show{
   // speech: a bubble over the speaker; mouth moves on the syllables; returns its length
   say(who,s,{at=this.now,hold=.35,big=false,rate=1,wait=true,side=0,mute=false,cut=0}={}){const syl=[];let t=at+.06;for(const w of s.split(' ')){const n=Math.max(1,(w.toLowerCase().match(/[aeiouy]+/g)||[]).length);for(let i=0;i<n;i++){syl.push(+t.toFixed(3));t+=.125/rate}t+=/[.!?…]$/.test(w)?.3/rate:/,$/.test(w)?.17/rate:.045/rate}
     const real=this.real[this.lines.length+1];if(real){const k=(real-.06)/(t-at-.06);for(let i=0;i<syl.length;i++)syl[i]=+(at+.06+(syl[i]-at-.06)*k).toFixed(3);t=at+real} // a real recording sets the pace
-    const talk=t,end=t+hold;this.lines.push({who,s,a:at,talk,b:end,syl,big,side});if(cut){const c=at+cut;this.lines[this.lines.length-1].b=c;this.lines[this.lines.length-1].talk=Math.min(talk,c);for(let i=syl.length-1;i>=0;i--)if(syl[i]>c-.06)syl.splice(i,1);if(!syl.length)syl.push(at+.06);if(!mute)this.audio.push({t:at,n:'voice',who,s,syl,id:this.lines.length,p:pitch(who)});if(wait)this.now=c;return cut}
+    const talk=t,end=t+hold;this.lines.push({who,s,a:at,talk,b:end,syl,big,side,env:this.env[this.lines.length+1]});if(cut){const c=at+cut;this.lines[this.lines.length-1].b=c;this.lines[this.lines.length-1].talk=Math.min(talk,c);for(let i=syl.length-1;i>=0;i--)if(syl[i]>c-.06)syl.splice(i,1);if(!syl.length)syl.push(at+.06);if(!mute)this.audio.push({t:at,n:'voice',who,s,syl,id:this.lines.length,p:pitch(who)});if(wait)this.now=c;return cut}
     if(!mute)this.audio.push({t:at,n:'voice',who,s,syl,id:this.lines.length,p:pitch(who)});if(wait)this.now=end;return end-at}
-  mouth(who,t){for(const l of this.lines)if(l.who===who&&t>=l.a&&t<l.talk){let m=0;for(const s of l.syl)if(t>=s&&t<s+.13)m=Math.sin((t-s)/.13*Math.PI);return .12+m*.75}return 0}
+  mouth(who,t){for(const l of this.lines)if(l.who===who&&t>=l.a&&t<l.talk){if(l.env)return .1+.9*clamp(l.env[Math.floor((t-l.a)*30)]||0);let m=0;for(const s of l.syl)if(t>=s&&t<s+.13)m=Math.sin((t-s)/.13*Math.PI);return .12+m*.75}return 0}
 }
 /* ---------- the canyon set ---------- */
 const U=130,LAVA=430; // px per letter, lava level below the cliff tops

@@ -1,0 +1,2 @@
+// node pick.js episode.js out.png columns t1 t2 ...  -> chosen moments, larger
+const [,,ep,out,cols,...T]=process.argv,path=require('path'),fs=require('fs'),{createCanvas}=require('@napi-rs/canvas'),e=require(path.resolve(ep)),w=Math.round(1920/+cols),h=Math.round(w*9/16),c=createCanvas(e.W,e.H),x=c.getContext('2d'),s=createCanvas(w*cols,h*Math.ceil(T.length/cols)),y=s.getContext('2d');T.forEach((t,i)=>{e.draw(x,+t);y.drawImage(c,(i%cols)*w,Math.floor(i/cols)*h,w,h)});fs.writeFileSync(out,s.toBuffer('image/png'));
