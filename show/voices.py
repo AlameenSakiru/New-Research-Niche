@@ -29,6 +29,12 @@ CAST = {
  "OHIO": ("Sadachbia", 1, "a cheerful person telling his favourite riddle"),
  "NORTH DAKOTA": ("Alnilam", 0, "a confident, marching, slightly clueless man"),
 }
+STYLE = {
+ "D.C.": "bored, flat, tired, deadpan, slow", "RHODE ISLAND": "shy, soft, small, hopeful", "TEXAS": "loud, proud, slow Texas cowboy drawl",
+ "CALIFORNIA": "relaxed, cool, unbothered, laid-back surfer", "ALASKA": "very slow, gentle, polite, deep", "FLORIDA": "wild, shouting, thrilled, overexcited",
+ "MASSACHUSETTS": "loud, fast, cocky, Boston accent", "PENNSYLVANIA": "smug, superior, know-it-all", "NEW YORK": "impatient, annoyed, loud, New York accent",
+ "WYOMING": "quiet, polite, surprised", "DELAWARE": "tiny, proud, very eager", "IOWA": "cheerful, sudden bright idea", "NEBRASKA": "serious, deeply moved",
+ "HAWAII": "sleepy, completely calm", "OHIO": "cheerful, playful", "NORTH DAKOTA": "confident, booming, proud", "EVERYONE": "shouting, cheering, excited crowd"}
 CROWD = [("Puck", 2), ("Fenrir", -3), ("Leda", 0), ("Algenib", 1)]
 CROWD_STYLE = "one excited person in a cheering cartoon crowd, shouting"
 
@@ -56,17 +62,33 @@ def model():
 
 
 def speak(m, voice, style, L):
-    say = "\n\n".join(f'{i + 1}. {("(" + l["how"] + ") ") if l["how"] else ""}{l["text"]}' for i, l in enumerate(L))
-    prompt = (f"Act as {style}. This is a comedy cartoon. Perform only the words of the line"
-              f"{'s' if len(L) > 1 else ''} below. Do not read numbers or anything in brackets; brackets say how to act the line."
-              f"{' Leave two full seconds of silence between lines.' if len(L) > 1 else ''}\n\n{say if len(L) > 1 else say[3:]}")
+    if m.startswith("gemini-3.8"):          # directions go in their own field; the text is read word for word
+        who = L[0]["who"]; parts = [{"text": l["text"] + (" <long pause>" if i < len(L) - 1 else ""), "speechMetadata": {"style": ", ".join(x for x in (l["how"], STYLE[who]) if x)}} for i, l in enumerate(L)]
+        return audio(call(f"models/{m}:generateContent", {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}))
+    say = " [pause for two seconds] ".join(l["text"] for l in L); how = ", ".join(dict.fromkeys(l["how"] for l in L if l["how"]))
+    prompt = f"Read aloud as {style}{', ' + how if how else ''}: {say}"
     b = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    d = call(f"models/{m}:generateContent", b)
+    return audio(call(f"models/{m}:generateContent", b))
+
+
+def audio(d):
     p = next(p["inlineData"] for p in d["candidates"][0]["content"]["parts"] if "inlineData" in p)
     raw = base64.b64decode(p["data"])
     if raw[:4] == b"RIFF":
         raw = raw[44:]
     return np.frombuffer(raw[:len(raw) // 2 * 2], "<i2").astype(np.float32) / 32768
+
+
+def hear(path):
+    """what does a second AI hear in this file? (a check, because the words must match the script)"""
+    b = base64.b64encode(open(path, "rb").read()).decode()
+    for m in ("gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"):
+        try:
+            d = call(f"models/{m}:generateContent", {"contents": [{"parts": [{"inlineData": {"mimeType": "audio/wav", "data": b}}, {"text": "Write down exactly the words spoken, nothing else. Then on a new line, in at most 15 words, describe the voice: age, pitch, accent, mood."}]}]})
+            return d["candidates"][0]["content"]["parts"][0]["text"].strip().replace("\n", " // ")
+        except urllib.error.HTTPError as e:
+            if e.code not in (404, 429, 503): raise
+    return "(no listener available)"
 
 
 def trim(x, pad=.04):
@@ -109,7 +131,7 @@ def main():
     if what == "test":
         want = ["California, you're one player short.", "I'll take the cone.", "...The cone?", "It's taller.", "Stand back. Everything's bigger in Texas."]
         by = {w: [l for l in x if l["text"] in want] for w, x in by.items()}; by = {w: x for w, x in by.items() if x}
-    m, tts = model(); print("voice models offered:", tts, "-> using", m)
+    m, tts = model(); m = sys.argv[3] if len(sys.argv) > 3 else m; out = os.path.join(out, sys.argv[4]) if len(sys.argv) > 4 else out; os.makedirs(out, exist_ok=True); print("using", m)
     for w, x in by.items():
         x = [l for l in x if not os.path.exists(f"{out}/{l['id']}.wav")]
         if not x:
