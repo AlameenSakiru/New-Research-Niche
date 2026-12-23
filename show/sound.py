@@ -88,4 +88,4 @@ def main():
     duck=lfilter([1-.9997],[1,-.9997],(np.abs(vo)>.004).astype(float)); m=m[:N]*filt(g,8,o=1)*(1-.62*np.clip(duck*1.6,0,1))*.42
     x=dry+vo*1.25+m; x=np.tanh(x*1.15)/np.tanh(1.15); st=np.stack([x,np.concatenate([np.zeros(200),x[:-200]])*.35+x*.65],1); st/=np.abs(st).max()/.93
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000',sys.argv[2]],input=st.astype(np.float32).tobytes(),check=True)
-main()
+if __name__=='__main__': main()
