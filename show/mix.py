@@ -94,8 +94,8 @@ def fx(e, vd):
 
 
 # how loud each effect should feel (the loudest fifth of a second, ear-weighted). Voices sit around -18
-TARGET = dict(crack=-17, scratch=-17, hiss=-22, clunk=-14, launch=-15, click=-16, gulp=-20, page=-23, pss=-21, ow=-21, popcorn=-15, blub=-22, splash=-16.5, bonk=-15, wipe=-20, blink=-21, whistle=-20, true=-22, chomp=-17, grab=-18, ding=-20, book=-19, zip=-24,
-              squeak=-20, whoosh=-20, tada=-18, ref=-19, kick=-18, pour=-20, cheer=-18, womp=-18, slip=-20, kernel=-18, net=-23, slideup=-21, stomp=-17, crunch=-20, shutter=-24, tick=-21, thud=-18, rumble=-22, sip=-21, note=-21, choir=-19, flop=-20, breath=-24,
+TARGET = dict(crack=-18.5, scratch=-18, hiss=-22, clunk=-14, launch=-15, click=-16, gulp=-20, page=-23, pss=-21, ow=-21, popcorn=-15, blub=-22, splash=-18, bonk=-15, wipe=-20, blink=-21, whistle=-20, true=-22, chomp=-17, grab=-18, ding=-20, book=-19, zip=-28,
+              squeak=-20, whoosh=-20, tada=-18, ref=-19, kick=-18, pour=-20, cheer=-18, womp=-18, slip=-20, kernel=-18, net=-23, slideup=-21, stomp=-18, crunch=-20, shutter=-24, tick=-21, thud=-18, rumble=-22, sip=-21, note=-21, choir=-19, flop=-20, breath=-24,
               boing=-22, hit=-15, creak=-22, land=-23, pull=-21, heart=-20, cricket=-26, ting=-23, drumroll=-21, pop=-25, bugle=-18, step=-34)
 HP, SH = butter(2, 120 / (SR / 2), "high", output="sos"), butter(1, 1800 / (SR / 2), "high", output="sos")
 

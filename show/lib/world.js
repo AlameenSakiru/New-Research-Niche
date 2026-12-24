@@ -34,7 +34,7 @@ class World extends Show{
   squash(k,p=.25,at=this.now,d=.35){this.fn(k,'sy',d,u=>1-p*Math.sin(u/d*Math.PI*2.5)*(1-u/d),at);this.fn(k,'sx',d,u=>1+p*.7*Math.sin(u/d*Math.PI*2.5)*(1-u/d),at);this.set(k,{sx:1,sy:1},at+d+.001)}
   speak(k,s,o={}){return this.say(k,s,{big:true,hold:.22,...o})}
   // the whole crowd shouts: big words on screen, one per beat
-  shout(s,{beat=0,y=250,size=170,col='#ffe13d',wait=true,hold=.2}={}){const at=this.now,d=this.say('ALL',s,{wait,hold});this.over.push({n:'boom',a:at,b:at+d+.1,s,beat,y,size,col});return d}
+  shout(s,{beat=0,y=250,size=170,col='#ffe13d',wait=true,hold=.2}={}){const at=this.now,d=this.say('ALL',s,{wait,hold});this.over.push({n:'boom',a:at,b:at+d-.02,s,beat,y,size,col});return d}
   fact(s,{at=this.now,d,side='left',y=846}={}){d=d||Math.max(3.1,s.split(' ').length*.3+1.3);this.over.push({n:'fact',a:at,b:at+d,s,side,y});this.sfx('true',at+.12);return d}
   label(s,{at=this.now,d=1.6,x=0,y=0,size=64,col='#ffe13d'}={}){this.over.push({n:'label',a:at,b:at+d,s,x,y,size,col})}
   rays(at=this.now,d=.7){this.over.push({n:'rays',a:at,b:at+d})}

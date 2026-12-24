@@ -71,7 +71,7 @@ def call(path, body=None, stop=0):
     for k in range(6):
         try:
             q = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(q, timeout=60) as r:
+            with urllib.request.urlopen(q, timeout=240) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             s = e.read().decode("utf8", "replace")
@@ -174,7 +174,7 @@ def crowd(files, path, seed, beat=0, n=1):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "aecho=0.9:0.5:38|61:0.22|0.14,alimiter=limit=0.92", path], input=y.astype(np.float32).tobytes(), check=True)
 
 
-def record(folder, who=None, seconds=50):
+def record(folder, who=None, seconds=int(os.environ.get("PATIENCE", 50))):
     L = lines(folder); T = takes(folder, L); out = os.path.join(folder, "voices"); raw = os.path.join(os.environ.get("RAW", out), "raw"); os.makedirs(raw, exist_ok=True)
     stop = time.time() + seconds; jobs = []; full = {}; have = lambda l: all(os.path.exists(f"{out}/{i}.flac") for i in l["ids"])
     for t in T:
