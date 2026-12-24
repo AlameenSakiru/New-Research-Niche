@@ -75,7 +75,7 @@ def fx(e, vd):
     if n == "ow": return many([(0, filt(nz(int(.7 * SR)), 3500, "high") * np.exp(-T(.7) * 5) * .22), (0, sweep(np.linspace(500, 1500, int(.24 * SR))) * env(int(.24 * SR), .01, .1) * .14)], .8)
     if n == "clunk": return many([(0, sum(a * tone(f, .5, k) for f, a, k in ((182, 1, 9), (297, .7, 12), (431, .5, 17), (766, .3, 26)))), (0, thump(120, 45, .4, 10)), (0, air(500, 5000, .05, .001, .04) * .6)], .6) * .6
     if n == "true": return many([(0, S0.bell(1318.5, .5)), (.1, S0.bell(1975.5, .8))], 1) * .2
-    if n == "click": return many([(0, air(1500, 9000, .02, .001, .015)), (.035, tone(900, .1, 40)), (.035, thump(200, 90, .12, 25))], .2) * .75
+    if n == "click": return many([(0, air(1200, 6000, .03, .008, .02) * .5), (.035, tone(900, .1, 40) * env(int(.1 * SR), .003, .02)), (.035, thump(200, 90, .12, 25))], .2) * .75
     if n == "grab": return many([(0, air(700, 6000, .05, .001, .04) * .7), (0, thump(210, 100, .1, 28))], .15) * .7
     if n == "pull": return S0.fx({"n": "creak"})[::-1] * .9
     if n == "flop": return many([(0, swoosh(.12, 700, 1400, .3)), (.1, filt(nz(int(.14 * SR)), 1100) * np.exp(-T(.14) * 24) * .7), (.1, thump(110, 60, .15, 22) * .5)], .3)
@@ -143,7 +143,7 @@ def main():
         for n, z in (("voice", np.repeat(vo[:, None], 2, 1)), ("music", mu), ("effects", fxs)): subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", f"{os.environ['STEMS']}/{n}.wav"], input=z.astype(np.float32).tobytes(), check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_f32le", tmp], input=x.astype(np.float32).tobytes(), check=True)
     I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", subprocess.run(["ffmpeg", "-hide_banner", "-i", tmp, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr)[-1])
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", f"volume={-14.2 - I:.2f}dB,alimiter=limit=0.8:attack=3:release=60:level=false", "-ar", "48000", sys.argv[2]], check=True); os.remove(tmp)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", f"volume={-14.2 - I:.2f}dB,alimiter=limit=0.7:attack=2:release=60:level=false", "-ar", "48000", sys.argv[2]], check=True); os.remove(tmp)
     dbs = lambda z: 20 * np.log10(np.sqrt((z ** 2).mean()) + 1e-9); print(f"mixed {d['end']:.0f} s: {len([1 for e in d['events'] if e['n'] == 'voice']) - miss} voices ({miss} not recorded yet), {len(E)} effects, {len(seg)} pieces of music; before mastering {I:.1f} LUFS; voice {dbs(vo):.1f}, music {dbs(mu):.1f}, effects {dbs(fxs):.1f} dB")
 
 

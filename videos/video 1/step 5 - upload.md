@@ -4,7 +4,7 @@ Everything to copy and paste into YouTube Studio.
 
 ## Files
 
-- **Video:** `final/video.mp4`
+- **Video:** `final/United Mistakes 1 - FINAL.mp4`
 - **Thumbnail:** `thumbnail/thumbnail A.png`. Keep `thumbnail B.png` for later: if few people click, swap it in.
 - **Captions:** `final/captions.srt` (upload under Subtitles, English, "With timing")
 
@@ -24,7 +24,16 @@ In this cartoon the 50 US states are characters. The lava is rising, and the onl
 How long is YOUR state's name? Could it save everyone? Count the letters and tell us in the comments.
 
 CHAPTERS
-{{CHAPTERS}}
+0:00 Pick me
+1:20 The bench
+1:46 Then lava came
+2:37 Everything's bigger in Texas
+3:23 The bad ideas
+4:09 We need a long name
+5:11 Out of names
+5:39 The smallest state
+6:19 The crossing
+7:13 The new captain
 
 EVERY "TRUE" CARD IS A REAL FACT
 Wyoming has the fewest people: https://www.census.gov/quickfacts/WY
@@ -57,7 +66,7 @@ us states, 50 states, us states cartoon, us states animation, rhode island, texa
 | Comments | On |
 | Visibility | **Private** first. Watch it once on your phone, then set it to Public |
 
-## End screen (the last 13 seconds)
+## End screen (the last 15 seconds)
 
 The video leaves two empty shapes for this. In Studio, open End screen:
 
